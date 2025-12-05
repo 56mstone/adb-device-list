@@ -1,5 +1,5 @@
 # 📦 Instalación de la extensión localmente (.vsix)
-
+installar directo => cursor --install-extension adb-device-list-0.0.1.vsix
 Guía para generar e instalar tu extensión de VS Code o Cursor sin publicarla en el Marketplace.
 
 ------------------------------------------------------------
