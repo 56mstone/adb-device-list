@@ -1,0 +1,27 @@
+{
+  "name": "adb-device-list",
+  "displayName": "ADB Device List",
+  "description": "Muestra dispositivos ADB con nombre e IP en VS Code",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.92.0"
+  },
+  "activationEvents": [
+    "onCommand:adbDeviceList.showDevices"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "adbDeviceList.showDevices",
+        "title": "Mostrar dispositivos ADB"
+      }
+    ]
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@types/node": "^20.4.2",
+    "@types/vscode": "^1.92.0",
+    "eslint": "^8.50.0"
+  }
+}
